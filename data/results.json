@@ -1,0 +1,14 @@
+{
+  "measured": "2026-12-24",
+  "drafts": 60,
+  "minSupport": 0.26,
+  "groups": [
+    { "group": "sound", "total": 24, "rules": 23, "both": 22 },
+    { "group": "number", "total": 8, "rules": 5, "both": 7 },
+    { "group": "private", "total": 6, "rules": 6, "both": 6 },
+    { "group": "link", "total": 6, "rules": 6, "both": 6 },
+    { "group": "source", "total": 4, "rules": 4, "both": 4 },
+    { "group": "claim", "total": 8, "rules": 0, "both": 7 },
+    { "group": "misused", "total": 4, "rules": 0, "both": 1 }
+  ]
+}
