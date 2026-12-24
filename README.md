@@ -35,11 +35,11 @@ An AI that had not seen the code wrote 120 drafts, half in Turkish and half in E
 | Real number with the wrong meaning | 0 / 4 | 1 / 4 |
 | **All** | **44 / 60** | **53 / 60** |
 
-**The rules** run on rezan.dev. They compare numbers by value, so "six", "6" and "altı" are the same. They cannot see that a sentence is false when it brings no new number.
+**The rules** run on rezan.dev, in a copy built from this repository. They compare numbers by value, so "six", "6" and "altı" are the same. They cannot see that a sentence is false when it brings no new number.
 
-**The inference model** is an experiment and does not run on the site. It is a small [multilingual model](https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7) that reads a record and a sentence and says whether the second follows from the first. A draft passes when the cited records support the whole text or at least one sentence. It runs on a CPU without an API, at about 0.1 seconds per draft on a GitHub runner. The model is too large for the function that serves the site.
+**The inference model** is an experiment and does not run on the site. It is a small [multilingual model](https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7) that reads a record and a sentence and says whether the second follows from the first. A draft passes when the cited records support the whole text or at least one sentence. It runs on a CPU without an API. The median draft took 70 to 220 ms in three runs on GitHub's machines. The model file is 339 MB, which is too large for the function that serves the site.
 
-I tried four ways to combine its readings on the first 60 drafts, picked one and fixed its limit at 0.26. Then I ran it on the other 60 once. The [Tests](.github/workflows/tests.yml) workflow repeats that run and fails if a number in the table changes.
+I tried four ways to combine its readings on the first 60 drafts, picked one and fixed its limit at 0.26. The [commit with that limit](https://github.com/rezanicgil/iz-reply-check/commit/2794fb5) is older than the first run on the other 60. The [Tests](.github/workflows/tests.yml) workflow repeats that run and fails if a number in the table changes.
 
 ## Limits
 
