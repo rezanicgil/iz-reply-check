@@ -40,10 +40,18 @@ export const sentences = (text: string, lang: string): string[] =>
 export const premise = (ids: readonly string[], facts: Facts): string =>
   ids.map((id) => `${facts[id]![1]}: ${facts[id]![2]}`).join(" ");
 
-/** Reads every sentence of the draft next to the records it cites. */
-export async function readDraft(draft: Draft, facts: Facts, read: Reader): Promise<Reading[]> {
+// Chosen on data/dev.json, before the first run on data/test.json.
+export const MIN_SUPPORT = 0.26;
+
+/**
+ * How well the cited records support the draft, from 0 to 1: the best reading of the whole
+ * text or of one sentence. Small talk next to a fact needs no support of its own. The price is
+ * that one supported sentence can hide a false one.
+ */
+export async function support(draft: Draft, facts: Facts, read: Reader): Promise<number> {
   const records = premise(draft.evidence, facts);
-  const readings: Reading[] = [];
-  for (const sentence of sentences(draft.text, draft.lang)) readings.push(await read(records, sentence));
-  return readings;
+  let best = 0;
+  for (const text of new Set([draft.text, ...sentences(draft.text, draft.lang)]))
+    best = Math.max(best, (await read(records, text)).entailment);
+  return best;
 }
