@@ -1,0 +1,21 @@
+{
+  "name": "iz-reply-check",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Decides whether a reply drafted by a language model may reach the visitor",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "check": "tsc",
+    "test": "node --test tests/*.test.ts",
+    "rules": "node eval/rules.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

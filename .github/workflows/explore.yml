@@ -1,0 +1,27 @@
+name: Explore
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm install --package-lock-only
+      - uses: actions/upload-artifact@v4
+        with: { name: lock, path: package-lock.json }
+  readings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: npm install
+      - run: npx tsc
+      - run: node eval/readings.ts dev dev-readings.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: readings, path: dev-readings.json }

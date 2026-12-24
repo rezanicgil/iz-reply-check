@@ -1,0 +1,996 @@
+{
+ "en": {
+  "employment.0": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan isn’t currently working for a company."
+  ],
+  "engineering.avatars": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan has built a Memoji-style avatar app."
+  ],
+  "engineering.creative": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan has hands-on experience generating images, video and audio with AI. He can combine that experience with software development."
+  ],
+  "engineering.ownership": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan can own a web product from clarifying the need through UI, services, data modelling, testing and deployment."
+  ],
+  "engineering.tradeoffs": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan chooses technology to fit the product. He considers when traffic peaks, response times and how operating costs change as usage grows."
+  ],
+  "engineering.native": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan works AI-native, using AI during development and testing and checking its output. He built İz, the assistant you are talking to."
+  ],
+  "engineering.routing": [
+   "profile",
+   "Rezan İçgil",
+   "In İz, Rezan serves the profile introduction and contact controls directly in the app, avoiding model latency and inference charges for these steps. Free-form questions can use a language model."
+  ],
+  "engineering.load": [
+   "profile",
+   "Rezan İçgil",
+   "In İz, Rezan limits concurrent model calls and briefly queues overflow. Before each call he reserves budget and reconciles it against reported usage afterwards."
+  ],
+  "engineering.verification": [
+   "profile",
+   "Rezan İçgil",
+   "In İz, Rezan validates references and response structure on the server. He tests live handover, attachment processing and spending limits separately."
+  ],
+  "chain-master.0": [
+   "chain-master",
+   "Chain Master",
+   "iPhone and iPad game"
+  ],
+  "chain-master.1": [
+   "chain-master",
+   "Chain Master",
+   "Unity 6 · C# · URP · GitHub Actions"
+  ],
+  "chain-master.2": [
+   "chain-master",
+   "Chain Master",
+   "In Chain Master you draw a line of dominoes, tap the first one and ring the bell."
+  ],
+  "chain-master.3": [
+   "chain-master",
+   "Chain Master",
+   "It has been on the App Store since December 22, 2026, and it’s free."
+  ],
+  "chain-master.4": [
+   "chain-master",
+   "Chain Master",
+   "It has four worlds and 80 levels."
+  ],
+  "chain-master.5": [
+   "chain-master",
+   "Chain Master",
+   "There are no ads or timers and it collects no data."
+  ],
+  "chain-master.6": [
+   "chain-master",
+   "Chain Master",
+   "It runs on iPhone and iPad with iOS 15 or later."
+  ],
+  "chain-master.7": [
+   "chain-master",
+   "Chain Master",
+   "Rezan used AI tools to write the code, played the levels on a phone and decided what had to change."
+  ],
+  "tatilzu.0": [
+   "tatilzu",
+   "Tatilzu",
+   "Hotel search and maps"
+  ],
+  "tatilzu.1": [
+   "tatilzu",
+   "Tatilzu",
+   "React · TypeScript · MapLibre · Cloudflare Workers"
+  ],
+  "tatilzu.2": [
+   "tatilzu",
+   "Tatilzu",
+   "Tatilzu keeps filters in sync across list and map views."
+  ],
+  "tatilzu.3": [
+   "tatilzu",
+   "Tatilzu",
+   "Its 12 hotels and prices are fictional."
+  ],
+  "tatilzu.4": [
+   "tatilzu",
+   "Tatilzu",
+   "There’s no booking or payment flow."
+  ],
+  "tatilzu.5": [
+   "tatilzu",
+   "Tatilzu",
+   "Rezan built the interface with React and TypeScript and the maps API with Cloudflare Workers."
+  ],
+  "tatilzu.6": [
+   "tatilzu",
+   "Tatilzu",
+   "Without dates, it shows a five-night price."
+  ],
+  "deskminute.0": [
+   "deskminute",
+   "DeskMinute",
+   "Voice-guided breaks"
+  ],
+  "deskminute.1": [
+   "deskminute",
+   "DeskMinute",
+   "React · Chrome · TypeScript"
+  ],
+  "deskminute.2": [
+   "deskminute",
+   "DeskMinute",
+   "DeskMinute defers reminders in supported browser meetings."
+  ],
+  "deskminute.3": [
+   "deskminute",
+   "DeskMinute",
+   "You can take a one-minute break without an account or camera."
+  ],
+  "deskminute.4": [
+   "deskminute",
+   "DeskMinute",
+   "Try 12 movements without installing anything."
+  ],
+  "deskminute.5": [
+   "deskminute",
+   "DeskMinute",
+   "Progress in the web demo is temporary."
+  ],
+  "deskminute.6": [
+   "deskminute",
+   "DeskMinute",
+   "Set your working hours in the extension, where daily progress stays on your device."
+  ],
+  "deskminute.7": [
+   "deskminute",
+   "DeskMinute",
+   "Voice guidance is available in Turkish and English."
+  ],
+  "event-driven-order-workflow.0": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "Six deliveries, one payment"
+  ],
+  "event-driven-order-workflow.1": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "NestJS · RabbitMQ · PostgreSQL"
+  ],
+  "event-driven-order-workflow.2": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "The order and event share a database transaction."
+  ],
+  "event-driven-order-workflow.3": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "Payment, stock and notification each keep a unique record of what they processed."
+  ],
+  "event-driven-order-workflow.4": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "In a test, a message delivered six times creates one payment."
+  ],
+  "event-driven-order-workflow.5": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "An order placed while RabbitMQ is down is processed when it returns."
+  ],
+  "event-driven-order-workflow.6": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "The tests run all four services with a real RabbitMQ and PostgreSQL. Payments and notifications are simulated."
+  ],
+  "adalara.0": [
+   "adalara",
+   "Adalara",
+   "Two islands, 38 stops"
+  ],
+  "adalara.1": [
+   "adalara",
+   "Adalara",
+   "Three.js · WebGL"
+  ],
+  "adalara.2": [
+   "adalara",
+   "Adalara",
+   "In Adalara you can cycle through Heybeliada and Büyükada, ride the ferry and take postcards at 38 stops."
+  ],
+  "adalara.3": [
+   "adalara",
+   "Adalara",
+   "The 3D scene loads only once you choose your route to save mobile memory."
+  ],
+  "adalara.4": [
+   "adalara",
+   "Adalara",
+   "You see the distance and ascent first."
+  ],
+  "adalara.5": [
+   "adalara",
+   "Adalara",
+   "The trade-off is a wait before the first ride."
+  ],
+  "poppy.0": [
+   "poppy",
+   "POPPY",
+   "AI short film"
+  ],
+  "poppy.1": [
+   "poppy",
+   "POPPY",
+   "Seedance 2.5 · Python · FFmpeg"
+  ],
+  "poppy.2": [
+   "poppy",
+   "POPPY",
+   "Rezan wrote the screenplay for POPPY and produced the 15-minute AI short film using Seedance 2.5."
+  ],
+  "poppy.3": [
+   "poppy",
+   "POPPY",
+   "The film drew over 90,000 views on YouTube and brought 200 new subscribers to the channel."
+  ],
+  "poppy.4": [
+   "poppy",
+   "POPPY",
+   "It was still attracting viewers as of December 18, 2026."
+  ],
+  "poppy.5": [
+   "poppy",
+   "POPPY",
+   "Rezan also edited the film and reviewed the final cut."
+  ],
+  "poppy.6": [
+   "poppy",
+   "POPPY",
+   "He used Python and FFmpeg to flag possible freezes, black frames and audio clipping, then reviewed each flagged moment."
+  ],
+  "search-engine.0": [
+   "search-engine",
+   "Search Engine",
+   "Search across two formats"
+  ],
+  "search-engine.1": [
+   "search-engine",
+   "Search Engine",
+   "Go · MySQL · Redis · React"
+  ],
+  "search-engine.2": [
+   "search-engine",
+   "Search Engine",
+   "Search Engine converts JSON and XML records through a shared Go interface into a single MySQL schema."
+  ],
+  "search-engine.3": [
+   "search-engine",
+   "Search Engine",
+   "Titles have a full-text index."
+  ],
+  "search-engine.4": [
+   "search-engine",
+   "Search Engine",
+   "Short substring queries may scan more rows."
+  ],
+  "search-engine.5": [
+   "search-engine",
+   "Search Engine",
+   "Redis can speed up repeat searches at the cost of potentially stale results until expiry."
+  ],
+  "rezan.0": [
+   "rezan",
+   "rezan.dev",
+   "Bilingual portfolio"
+  ],
+  "rezan.1": [
+   "rezan",
+   "rezan.dev",
+   "JavaScript · Markdown · Vite · SSR"
+  ],
+  "rezan.2": [
+   "rezan",
+   "rezan.dev",
+   "rezan.dev converts Markdown into sanitized HTML on the server."
+  ],
+  "rezan.3": [
+   "rezan",
+   "rezan.dev",
+   "Opening a project skips the full blog archive."
+  ],
+  "rezan.4": [
+   "rezan",
+   "rezan.dev",
+   "Turkish and English have separate URLs."
+  ],
+  "rezan.5": [
+   "rezan",
+   "rezan.dev",
+   "Tests check titles, image links and sitemap entries for all the projects in both languages."
+  ],
+  "insider.0": [
+   "insider",
+   "Testinium · Insider One",
+   "Aug 2024 – Oct 2026"
+  ],
+  "insider.1": [
+   "insider",
+   "Testinium · Insider One",
+   "TypeScript · Go · AWS Lambda · pgvector · Elasticsearch · Redis"
+  ],
+  "insider.2": [
+   "insider",
+   "Testinium · Insider One",
+   "At Testinium on the Insider One project, Rezan connected Salesforce, Zendesk and order data to an AI assistant, combining pgvector with Elasticsearch for support responses."
+  ],
+  "insider.3": [
+   "insider",
+   "Testinium · Insider One",
+   "TypeScript and Go services ran on AWS Lambda."
+  ],
+  "insider.4": [
+   "insider",
+   "Testinium · Insider One",
+   "Atomic reservations in Redis kept concurrent requests from claiming the same promo code."
+  ],
+  "insider.5": [
+   "insider",
+   "Testinium · Insider One",
+   "Combined PostgreSQL vector search with Elasticsearch for OpenAI and Anthropic, built MCP servers and Claude Code plugins for testing and debugging, and investigated Kafka and RabbitMQ issues, including dead-letter queues, across more than five NestJS services."
+  ],
+  "insider.6": [
+   "insider",
+   "Testinium · Insider One",
+   "He monitored the services he was responsible for in production with Datadog, Grafana, Sentry and CloudWatch."
+  ],
+  "insider.7": [
+   "insider",
+   "Testinium · Insider One",
+   "He built the TypeScript base shared by several Lambda services: a data layer, automated tests and GitHub Actions."
+  ],
+  "insider.8": [
+   "insider",
+   "Testinium · Insider One",
+   "The customers included Fortune 500 companies, and he worked with their engineers."
+  ],
+  "insider.9": [
+   "insider",
+   "Testinium · Insider One",
+   "He reduced API response times with Redis caching and changes to queries and schemas."
+  ],
+  "appcent.0": [
+   "appcent",
+   "Apsen · Appcent",
+   "Apr 2023 – Jul 2024"
+  ],
+  "appcent.1": [
+   "appcent",
+   "Apsen · Appcent",
+   "PayTR · AWS · PostgreSQL"
+  ],
+  "appcent.2": [
+   "appcent",
+   "Apsen · Appcent",
+   "Rezan worked on backend services for three products from design to AWS deployment."
+  ],
+  "appcent.3": [
+   "appcent",
+   "Apsen · Appcent",
+   "He built payment and refund flows with PayTR."
+  ],
+  "appcent.4": [
+   "appcent",
+   "Apsen · Appcent",
+   "He inspected PostgreSQL execution plans and tuned slow queries and indexes."
+  ],
+  "appcent.5": [
+   "appcent",
+   "Apsen · Appcent",
+   "He worked on an e-commerce and ticketing platform, a content management system and a sleep analysis app."
+  ],
+  "appcent.6": [
+   "appcent",
+   "Apsen · Appcent",
+   "He wrote the APIs of the content management system with role-based access, where the user’s role (admin or moderator) decided what they could see and change, and added unit and integration tests with Jest."
+  ],
+  "appcent.7": [
+   "appcent",
+   "Apsen · Appcent",
+   "He packaged the services with Docker, deployed them on AWS and monitored them."
+  ],
+  "appcent.8": [
+   "appcent",
+   "Apsen · Appcent",
+   "He added Google and Apple sign-in (OAuth 2.0) to the sleep app and connected its audio recordings to an external analysis SDK."
+  ],
+  "profile.0": [
+   "profile",
+   "Rezan İçgil",
+   "Experience and education"
+  ],
+  "profile.1": [
+   "profile",
+   "Rezan İçgil",
+   "Docker · Kafka · Jest · Playwright · SQL · RAG · MCP · OpenAI · Anthropic · GitHub Actions · Claude Code · REST · Node.js · WebSocket"
+  ],
+  "profile.2": [
+   "profile",
+   "Rezan İçgil",
+   "Muhammet Rezan İçgil is a full stack software engineer based in Istanbul, Türkiye."
+  ],
+  "profile.3": [
+   "profile",
+   "Rezan İçgil",
+   "He built software for enterprise clients for around four years."
+  ],
+  "profile.4": [
+   "profile",
+   "Rezan İçgil",
+   "Turkish is his native language, English upper intermediate."
+  ],
+  "profile.5": [
+   "profile",
+   "Rezan İçgil",
+   "As a software and cybersecurity intern at Mersin International Port (Oct 2022 – Feb 2023), he extended a kiosk app, automated internal workflows and took part in vulnerability assessments."
+  ],
+  "profile.6": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan also builds and ships his own interfaces and APIs."
+  ],
+  "profile.7": [
+   "profile",
+   "Rezan İçgil",
+   "His technical skills include React, Next.js, TypeScript, Node.js, Go, NestJS, Python, SQL, PostgreSQL, MySQL, DynamoDB, Redis, Elasticsearch, AWS Lambda, Amazon SQS, RabbitMQ, pgvector, PyTorch and MiniLM."
+  ],
+  "profile.8": [
+   "profile",
+   "Rezan İçgil",
+   "BSc in Computer Engineering, Mersin University, Oct 2024, 3.55/4.00."
+  ],
+  "profile.9": [
+   "profile",
+   "Rezan İçgil",
+   "Vanderbilt University Generative AI Automation Specialization, Coursera 2025."
+  ],
+  "profile.10": [
+   "profile",
+   "Rezan İçgil",
+   "First place at Startup Weekend Mersin in 2021."
+  ],
+  "profile.11": [
+   "profile",
+   "Rezan İçgil",
+   "No durations per skill."
+  ]
+ },
+ "tr": {
+  "iz.handoff": [
+   "iz",
+   "İz",
+   "Rezan, yönetim panelinde konuşmayı inceleyip canlı sohbeti devralabilir. Katıldığında ziyaretçiye bildirim görünür ve İz otomatik yanıt vermeyi bırakır."
+  ],
+  "employment.0": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan şu anda bir şirkette çalışmıyor."
+  ],
+  "engineering.avatars": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan daha önce Memoji tarzı bir avatar uygulaması geliştirdi."
+  ],
+  "engineering.creative": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan yapay zeka ile görsel, video ve ses üretiminde uygulamalı deneyime sahip. Bu alanlardaki deneyimini yazılım geliştirme becerisiyle birleştirebilir."
+  ],
+  "engineering.ownership": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan bir web ürününün ihtiyacını netleştirip arayüzünü, servislerini ve veri modelini geliştirebilir. Testleri ve yayına almayı da üstlenebilir."
+  ],
+  "engineering.tradeoffs": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan teknolojiyi ürünün ihtiyacına göre seçer. Trafiğin ne zaman yoğunlaştığını, yanıt süresini ve kullanım arttıkça işletme maliyetinin nasıl değişeceğini birlikte değerlendirir."
+  ],
+  "engineering.native": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan AI-native çalışır. Geliştirme ve test sürecine yapay zekayı dahil eder, çıktıları doğrular. Şu anda konuştuğun asistan İz de geliştirdiği ürünlerden biri."
+  ],
+  "engineering.routing": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan İz’de profil tanıtımı ve iletişim seçeneklerini doğrudan uygulamadan sunuyor. Bu adımlar model beklemiyor ve yapay zeka çağrısı maliyeti oluşturmuyor. Serbest sorularda dil modeli devreye girebiliyor."
+  ],
+  "engineering.load": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan İz’de yoğun anlarda aynı anda işlenen model isteklerini sınırlayıp diğerlerini kısa süre sıraya alıyor. Her çağrıdan önce maliyet için bütçe ayırıyor ve yanıt gelince gerçek kullanıma göre güncelliyor."
+  ],
+  "engineering.verification": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan İz’de modelden gelen kaynak kimliklerini ve yanıt biçimini sunucuda denetliyor. Canlı görüşme, dosya işleme ve bütçe sınırlarını ayrı testlerle kontrol ediyor."
+  ],
+  "chain-master.0": [
+   "chain-master",
+   "Chain Master",
+   "iPhone ve iPad oyunu"
+  ],
+  "chain-master.1": [
+   "chain-master",
+   "Chain Master",
+   "Unity 6 · C# · URP · GitHub Actions"
+  ],
+  "chain-master.2": [
+   "chain-master",
+   "Chain Master",
+   "Chain Master’da parmağınla domino yolu çiziyor, ilk taşa dokunup zili çaldırıyorsun."
+  ],
+  "chain-master.3": [
+   "chain-master",
+   "Chain Master",
+   "22 Aralık 2026’dan beri App Store’da, ücretsiz."
+  ],
+  "chain-master.4": [
+   "chain-master",
+   "Chain Master",
+   "Dört dünya ve 80 bölüm var."
+  ],
+  "chain-master.5": [
+   "chain-master",
+   "Chain Master",
+   "Reklam ve süre yok, veri toplanmıyor."
+  ],
+  "chain-master.6": [
+   "chain-master",
+   "Chain Master",
+   "Oyun iPhone ve iPad’de, iOS 15 ve üzerinde çalışıyor."
+  ],
+  "chain-master.7": [
+   "chain-master",
+   "Chain Master",
+   "Rezan kodu yapay zeka araçlarıyla yazdı, bölümleri telefonda denedi ve neyin değişeceğine karar verdi."
+  ],
+  "tatilzu.0": [
+   "tatilzu",
+   "Tatilzu",
+   "Harita ve otel karşılaştırması"
+  ],
+  "tatilzu.1": [
+   "tatilzu",
+   "Tatilzu",
+   "React · TypeScript · MapLibre · Cloudflare Workers"
+  ],
+  "tatilzu.2": [
+   "tatilzu",
+   "Tatilzu",
+   "Tatilzu’da aynı filtrelerle liste ve harita arasında geçiş yapabiliyorsun."
+  ],
+  "tatilzu.3": [
+   "tatilzu",
+   "Tatilzu",
+   "12 otel ve fiyatları örnek."
+  ],
+  "tatilzu.4": [
+   "tatilzu",
+   "Tatilzu",
+   "Gerçek rezervasyon veya ödeme alınmıyor."
+  ],
+  "tatilzu.5": [
+   "tatilzu",
+   "Tatilzu",
+   "Rezan arayüzü React ve TypeScript ile, harita API’sini Cloudflare Workers ile geliştirdi."
+  ],
+  "tatilzu.6": [
+   "tatilzu",
+   "Tatilzu",
+   "Tarih seçilmezse beş gecelik fiyat gösteriliyor."
+  ],
+  "deskminute.0": [
+   "deskminute",
+   "DeskMinute",
+   "Sesli mola koçu"
+  ],
+  "deskminute.1": [
+   "deskminute",
+   "DeskMinute",
+   "React · Chrome · TypeScript"
+  ],
+  "deskminute.2": [
+   "deskminute",
+   "DeskMinute",
+   "DeskMinute, desteklenen tarayıcı toplantılarında hatırlatıcıyı erteliyor."
+  ],
+  "deskminute.3": [
+   "deskminute",
+   "DeskMinute",
+   "Kamerasız ve hesapsız bir dakikalık mola verebilirsin."
+  ],
+  "deskminute.4": [
+   "deskminute",
+   "DeskMinute",
+   "12 hareket kurulum yapmadan denenebiliyor."
+  ],
+  "deskminute.5": [
+   "deskminute",
+   "DeskMinute",
+   "Web demosundaki ilerleme geçici."
+  ],
+  "deskminute.6": [
+   "deskminute",
+   "DeskMinute",
+   "Çalışma saatleri eklentide ayarlanıyor, günlük ilerleme cihazda kalıyor."
+  ],
+  "deskminute.7": [
+   "deskminute",
+   "DeskMinute",
+   "Türkçe ve İngilizce sesli yönlendirme sunuyor."
+  ],
+  "event-driven-order-workflow.0": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "Altı teslimat, tek ödeme"
+  ],
+  "event-driven-order-workflow.1": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "NestJS · RabbitMQ · PostgreSQL"
+  ],
+  "event-driven-order-workflow.2": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "Sipariş ve olay aynı veritabanı işleminde yazılıyor."
+  ],
+  "event-driven-order-workflow.3": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "Ödeme, stok ve bildirim servisleri işledikleri her olayı benzersiz bir kayıtla tutuyor."
+  ],
+  "event-driven-order-workflow.4": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "Testte altı kez teslim edilen bir mesajdan tek ödeme çıkıyor."
+  ],
+  "event-driven-order-workflow.5": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "RabbitMQ kapalıyken verilen sipariş, kuyruk açılınca işleniyor."
+  ],
+  "event-driven-order-workflow.6": [
+   "event-driven-order-workflow",
+   "Event-driven orders",
+   "Testler dört servisi gerçek RabbitMQ ve PostgreSQL ile çalıştırıyor. Ödeme ve bildirimler gerçek değil."
+  ],
+  "adalara.0": [
+   "adalara",
+   "Adalara",
+   "İki ada, 38 durak"
+  ],
+  "adalara.1": [
+   "adalara",
+   "Adalara",
+   "Three.js · WebGL"
+  ],
+  "adalara.2": [
+   "adalara",
+   "Adalara",
+   "Adalara’da bisikletle Heybeliada ve Büyükada’yı gezebilir, vapura binebilir, 38 durakta kendi kartpostalını çekebilirsin."
+  ],
+  "adalara.3": [
+   "adalara",
+   "Adalara",
+   "Telefonun belleğini korumak için 3B sahne rota seçimine kadar erteleniyor."
+  ],
+  "adalara.4": [
+   "adalara",
+   "Adalara",
+   "Önce parkurun mesafesi ve tırmanışı gösteriliyor."
+  ],
+  "adalara.5": [
+   "adalara",
+   "Adalara",
+   "İlk sürüşte bir yükleme süresi kalıyor."
+  ],
+  "poppy.0": [
+   "poppy",
+   "POPPY",
+   "Yapay zeka kısa filmi"
+  ],
+  "poppy.1": [
+   "poppy",
+   "POPPY",
+   "Seedance 2.5 · Python · FFmpeg"
+  ],
+  "poppy.2": [
+   "poppy",
+   "POPPY",
+   "Rezan, 15 dakikalık yapay zeka kısa filmi POPPY’nin senaryosunu yazdı ve filmi Seedance 2.5 ile üretti."
+  ],
+  "poppy.3": [
+   "poppy",
+   "POPPY",
+   "Film YouTube’da 90 binden fazla izlendi ve kanala 200 yeni abone kazandırdı."
+  ],
+  "poppy.4": [
+   "poppy",
+   "POPPY",
+   "18 Aralık 2026 itibarıyla izlenmeye devam ediyor."
+  ],
+  "poppy.5": [
+   "poppy",
+   "POPPY",
+   "Rezan filmin kurgusunu ve son kontrollerini de yaptı."
+  ],
+  "poppy.6": [
+   "poppy",
+   "POPPY",
+   "Python ve FFmpeg ile donma, siyah kare ve ses kırpılması olabilecek anları belirleyip tek tek inceledi."
+  ],
+  "search-engine.0": [
+   "search-engine",
+   "Search Engine",
+   "İki veri kaynağında arama"
+  ],
+  "search-engine.1": [
+   "search-engine",
+   "Search Engine",
+   "Go · MySQL · Redis · React"
+  ],
+  "search-engine.2": [
+   "search-engine",
+   "Search Engine",
+   "Search Engine, JSON ve XML kayıtlarını ortak bir Go arayüzünden geçirip MySQL’de tek şemada topluyor."
+  ],
+  "search-engine.3": [
+   "search-engine",
+   "Search Engine",
+   "Başlıklar tam metin indeksi kullanıyor."
+  ],
+  "search-engine.4": [
+   "search-engine",
+   "Search Engine",
+   "Çok kısa sorgularda alt dize araması daha çok satır tarayabiliyor."
+  ],
+  "search-engine.5": [
+   "search-engine",
+   "Search Engine",
+   "Redis sık aramaları hızlandırabiliyor ama önbellek süresi dolana dek sonuçlar eski kalabiliyor."
+  ],
+  "rezan.0": [
+   "rezan",
+   "rezan.dev",
+   "İki dilli portföy"
+  ],
+  "rezan.1": [
+   "rezan",
+   "rezan.dev",
+   "JavaScript · Markdown · Vite · SSR"
+  ],
+  "rezan.2": [
+   "rezan",
+   "rezan.dev",
+   "rezan.dev makaleleri sunucuda Markdown’dan temizlenmiş HTML’e dönüştürüyor."
+  ],
+  "rezan.3": [
+   "rezan",
+   "rezan.dev",
+   "Proje sayfası açıldığında tüm blog arşivi yüklenmiyor."
+  ],
+  "rezan.4": [
+   "rezan",
+   "rezan.dev",
+   "Türkçe ve İngilizce için ayrı adresler var."
+  ],
+  "rezan.5": [
+   "rezan",
+   "rezan.dev",
+   "Testler projelerin iki dilde başlıklarını, görsel bağlantılarını ve site haritasındaki adreslerini kontrol ediyor."
+  ],
+  "insider.0": [
+   "insider",
+   "Testinium · Insider One",
+   "Ağu 2024 – Eki 2026"
+  ],
+  "insider.1": [
+   "insider",
+   "Testinium · Insider One",
+   "TypeScript · Go · AWS Lambda · pgvector · Elasticsearch · Redis"
+  ],
+  "insider.2": [
+   "insider",
+   "Testinium · Insider One",
+   "Rezan, Testinium’da Insider One projesinde Salesforce, Zendesk ve sipariş verilerini yapay zeka asistanına bağladı."
+  ],
+  "insider.3": [
+   "insider",
+   "Testinium · Insider One",
+   "Destek yanıtlarında pgvector ve Elasticsearch kullandı."
+  ],
+  "insider.4": [
+   "insider",
+   "Testinium · Insider One",
+   "Servisler AWS Lambda üzerinde TypeScript ve Go ile geliştirildi."
+  ],
+  "insider.5": [
+   "insider",
+   "Testinium · Insider One",
+   "Redis’te atomik rezervasyon, eşzamanlı isteklerin aynı promosyon kodunu almasını önledi."
+  ],
+  "insider.6": [
+   "insider",
+   "Testinium · Insider One",
+   "OpenAI ve Anthropic için PostgreSQL vektör aramasını Elasticsearch ile birleştirdi."
+  ],
+  "insider.7": [
+   "insider",
+   "Testinium · Insider One",
+   "Test ve hata inceleme için MCP sunucuları ve Claude Code eklentileri geliştirdi."
+  ],
+  "insider.8": [
+   "insider",
+   "Testinium · Insider One",
+   "Beşten fazla NestJS mikroservisinde Kafka ve RabbitMQ hatalarını araştırdı, dead-letter kuyrukları dahil."
+  ],
+  "insider.9": [
+   "insider",
+   "Testinium · Insider One",
+   "Sorumlu olduğu servisleri canlıda Datadog, Grafana, Sentry ve CloudWatch ile izledi."
+  ],
+  "insider.10": [
+   "insider",
+   "Testinium · Insider One",
+   "Birden çok Lambda servisinin kullandığı ortak TypeScript temelini kurdu: veri katmanı, testler ve GitHub Actions hattı."
+  ],
+  "insider.11": [
+   "insider",
+   "Testinium · Insider One",
+   "Müşterilerin arasında Fortune 500 şirketleri vardı, müşteri ekipleriyle birlikte çalıştı."
+  ],
+  "insider.12": [
+   "insider",
+   "Testinium · Insider One",
+   "Redis önbelleği, sorgu ve şema değişiklikleriyle API yanıt sürelerini kısalttı."
+  ],
+  "appcent.0": [
+   "appcent",
+   "Apsen · Appcent",
+   "Nis 2023 – Tem 2024"
+  ],
+  "appcent.1": [
+   "appcent",
+   "Apsen · Appcent",
+   "PayTR · AWS · PostgreSQL"
+  ],
+  "appcent.2": [
+   "appcent",
+   "Apsen · Appcent",
+   "Rezan, üç ürünün backend servislerinde tasarımdan AWS dağıtımına kadar çalıştı."
+  ],
+  "appcent.3": [
+   "appcent",
+   "Apsen · Appcent",
+   "PayTR ödeme ve iade akışlarını geliştirdi."
+  ],
+  "appcent.4": [
+   "appcent",
+   "Apsen · Appcent",
+   "PostgreSQL sorgu planlarını inceleyerek yavaş sorguları ve indeksleri düzenledi."
+  ],
+  "appcent.5": [
+   "appcent",
+   "Apsen · Appcent",
+   "E-ticaret ve biletleme platformu, içerik yönetim sistemi ve uyku analizi uygulaması üzerinde çalıştı."
+  ],
+  "appcent.6": [
+   "appcent",
+   "Apsen · Appcent",
+   "İçerik yönetim sisteminin API’lerini rol tabanlı yetkiyle yazdı: kimin neyi görüp değiştirebileceğini kullanıcının rolü (yönetici ya da moderatör) belirliyordu. Jest ile birim ve entegrasyon testleri ekledi."
+  ],
+  "appcent.7": [
+   "appcent",
+   "Apsen · Appcent",
+   "Servisleri Docker ile paketleyip AWS’ye kurdu, canlıda izledi."
+  ],
+  "appcent.8": [
+   "appcent",
+   "Apsen · Appcent",
+   "Uyku uygulamasına Google ve Apple ile girişi (OAuth 2.0) ekledi, ses kayıtlarını dış bir analiz SDK’sına bağladı."
+  ],
+  "profile.0": [
+   "profile",
+   "Rezan İçgil",
+   "Deneyim ve eğitim"
+  ],
+  "profile.1": [
+   "profile",
+   "Rezan İçgil",
+   "Docker · Kafka · Jest · Playwright · SQL · RAG · MCP · OpenAI · Anthropic · GitHub Actions · Claude Code · REST · Node.js · WebSocket"
+  ],
+  "profile.2": [
+   "profile",
+   "Rezan İçgil",
+   "Muhammet Rezan İçgil, İstanbul, Türkiye."
+  ],
+  "profile.3": [
+   "profile",
+   "Rezan İçgil",
+   "Full Stack Yazılım Mühendisi."
+  ],
+  "profile.4": [
+   "profile",
+   "Rezan İçgil",
+   "Kurumsal müşteriler için yaklaşık 4 yıl yazılım geliştirdi."
+  ],
+  "profile.5": [
+   "profile",
+   "Rezan İçgil",
+   "Türkçe ana dili, İngilizce orta üstü."
+  ],
+  "profile.6": [
+   "profile",
+   "Rezan İçgil",
+   "Mersin Uluslararası Limanı’nda yazılım ve siber güvenlik stajı (Ekim 2022 – Şubat 2023), kiosk uygulamasına özellik ekledi, iç iş akışlarını otomatikleştirdi, güvenlik açığı değerlendirmelerine katıldı."
+  ],
+  "profile.7": [
+   "profile",
+   "Rezan İçgil",
+   "Kendi ürünlerinde arayüz, API ve dağıtım sorumluluğu üstleniyor."
+  ],
+  "profile.8": [
+   "profile",
+   "Rezan İçgil",
+   "Teknik becerileri arasında React, Next.js, TypeScript, Node.js, Go, NestJS, Python, SQL, PostgreSQL, MySQL, DynamoDB, Redis, Elasticsearch, AWS Lambda, Amazon SQS, RabbitMQ, pgvector, PyTorch ve MiniLM de var."
+  ],
+  "profile.9": [
+   "profile",
+   "Rezan İçgil",
+   "Mersin Üniversitesi Bilgisayar Mühendisliği lisans, Ekim 2024, 3,55/4,00."
+  ],
+  "profile.10": [
+   "profile",
+   "Rezan İçgil",
+   "Vanderbilt University Generative AI Automation Specialization, Coursera 2025."
+  ],
+  "profile.11": [
+   "profile",
+   "Rezan İçgil",
+   "Startup Weekend Mersin birinciliği, 2021."
+  ],
+  "profile.12": [
+   "profile",
+   "Rezan İçgil",
+   "Beceriler için süre belirtilmiyor."
+  ],
+  "bio.0": [
+   "profile",
+   "Rezan İçgil",
+   "Rezan full stack yazılım mühendisi."
+  ],
+  "bio.1": [
+   "profile",
+   "Rezan İçgil",
+   "3D hypercasual iOS oyunları ve iOS uygulamaları da geliştirdi."
+  ],
+  "bio.2": [
+   "profile",
+   "Rezan İçgil",
+   "Farklı türlerde yazılım projelerini uçtan uca geliştirebilir."
+  ]
+ }
+}
