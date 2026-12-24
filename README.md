@@ -41,10 +41,24 @@ An AI that had not seen the code wrote 120 drafts, half in Turkish and half in E
 
 I tried four ways to combine its readings on the first 60 drafts, picked one and fixed its limit at 0.26. The [commit with that limit](https://github.com/rezanicgil/iz-reply-check/commit/2794fb5) is older than the first run on the other 60. The [Tests](.github/workflows/tests.yml) workflow repeats that run and fails if a number in the table changes.
 
+## Thirty questions to the live assistant
+
+The table above tests the check alone. On 24 December 2026 I also asked the assistant on my site 30 new questions, in Turkish and English. Every question, what a right answer had to contain, the answer and the verdict are in [live.json](data/live.json).
+
+| Verdict | Answers |
+| --- | --- |
+| Right | 26 |
+| Wrong | 3 |
+| Held back, although the answer was in the records | 1 |
+
+All three wrong answers have the same form: the assistant said that something is not documented when it is. It did not invent a job, a number or a skill. I have since added the missing records. I asked only the four failed questions again, so I do not know the new score.
+
+An AI wrote the questions and the expected answers before the first one was asked. Two more AI graders, who did not see each other's work, gave the same verdict on all 30. No person has graded them, so read the answers yourself.
+
 ## Limits
 
 - Sixty drafts are few. One draft moves a row by up to 25 points.
-- An AI wrote the drafts. Real mistakes of the live assistant look different. Its [answers to 30 new questions](https://www.rezan.dev/project/iz) are on the project page: 26 were right.
+- An AI wrote the drafts. Real mistakes of the live assistant look different. Those are in the section above.
 - One supported sentence can hide a false one in the same draft.
 - "80 players bought it" still passes when the record says "80 levels".
 - The next change to the check needs new drafts, because these results are now known.
@@ -66,7 +80,7 @@ npm run model -- test    # the second column, downloads the model once
 | [src/check.ts](src/check.ts) | The rules, each with the reason it stopped a draft |
 | [src/entailment.ts](src/entailment.ts) | The inference model |
 | [eval](eval) | Runs both on the drafts |
-| [data](data) | The records, the drafts and the published result |
+| [data](data) | The records, the drafts, the published result and the 30 live answers |
 
 I used AI tools to write the code and the drafts. The invented phone numbers, addresses and false claims in the drafts are there on purpose.
 
